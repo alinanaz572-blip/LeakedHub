@@ -1,0 +1,18 @@
+{
+  "users": {
+    "testuser": {
+      "password": "password123",
+      "credits": 10
+    }
+  },
+  "admin": {
+    "username": "admin",
+    "password": "adminpass"
+  },
+  "price_list": [
+    "100 Credits - $5",
+    "250 Credits - $10",
+    "500 Credits - $18",
+    "1000 Credits - $30"
+  ]
+}
